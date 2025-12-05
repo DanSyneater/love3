@@ -81,6 +81,14 @@ export default {
           busy: "rgb(239 68 68)",
           offline: "rgb(156 163 175)",
         },
+        love: {
+          pink: "hsl(var(--love-pink) / <alpha-value>)",
+          "pink-light": "hsl(var(--love-pink-light) / <alpha-value>)",
+          blue: "hsl(var(--love-blue) / <alpha-value>)",
+          mint: "hsl(var(--love-mint) / <alpha-value>)",
+          yellow: "hsl(var(--love-yellow) / <alpha-value>)",
+          purple: "hsl(var(--love-purple) / <alpha-value>)",
+        },
       },
       fontFamily: {
         sans: ["var(--font-sans)"],
@@ -88,6 +96,10 @@ export default {
         mono: ["var(--font-mono)"],
       },
       keyframes: {
+        "scroll-left": {
+          "0%": { transform: "translateX(0)" },
+          "100%": { transform: "translateX(-50%)" },
+        },
         "accordion-down": {
           from: { height: "0" },
           to: { height: "var(--radix-accordion-content-height)" },
@@ -100,6 +112,7 @@ export default {
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "scroll-left": "scroll-left 30s linear infinite",
       },
     },
   },
