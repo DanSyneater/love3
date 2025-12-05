@@ -1,0 +1,307 @@
+Website for A Stationery company : lovestationery.co.za Main brands are all on https://www.silveray.co.za/our-brands/ please use atleast 10
+
+🎨 Theme Summary
+
+Brand Name: LoveStationery Tagline: "All your faves, one happy place" Brand Voice: Fun, creative, youthful, passionate about stationery Primary Audience: Students, creative professionals, stationery enthusiasts Color Mood: Vibrant, playful, modern with pastel accents Design Style: Clean, rounded corners, generous whitespace, hover interactions
+
+Banners on all pages must be fun Stationery based banners!
+
+Kind of idea!
+
+📄 Pages Overview
+
+Home Page (/)
+Purpose: Landing page to welcome visitors and showcase brands/categories
+
+Sections:
+
+Hero Banner: Full-width image with CTA buttons ("Shop Now", "Learn more")
+
+Image: Generated Image November 18, 2025 - 8_28AM.png
+
+Height: Responsive (h-96 md:h-[60vh] lg:h-[70vh])
+
+Overlay: 20% black with bottom-positioned CTAs
+
+Brand Ticker: Horizontal scrolling showcase of 6 brands
+
+Croxley, Dymo, Sharpie, Parker, Paper Mate, Waterman
+
+White squares with logo images
+
+Hover effects: shadow and translate-y
+
+Shop by Category: Grid of 4 category cards
+
+Writing, Paper, Labeling, Markers
+
+Images with colored backgrounds
+
+Links to product list filtered by category
+
+Newsletter Signup: Email capture form
+
+Light pink background
+
+Centered layout with input + button
+
+Layout: Full-width sections with max-w-7xl containers
+
+Product List (/products)
+Purpose: Browse all products with advanced filtering
+
+Features:
+
+Rotating Banner: 3 images cycling every 5 seconds
+
+Navigation dots and hover arrows
+
+No text overlay (clean image display)
+
+Sidebar Filters (Sticky):
+
+Search: Live text search across name/brand/category
+
+Brand Filter: Multi-select checkboxes for 6 brands
+
+Category Filter: Single-select for 4 categories
+
+Price Range: Slider from R0 to R1000
+
+Clear All: Button to reset filters
+
+Product Grid: Responsive (1/2/3 columns)
+
+Hover effects: scale, shadow, border color
+
+Quick add-to-cart button (desktop hover)
+
+Mobile: Plus button always visible
+
+Badges: "NEW" (blue), "SALE" (pink)
+
+Star ratings display when available
+
+Sort Options: Featured, Price (low/high), Top Rated
+
+Active Filter Chips: Display selected filters with remove buttons
+
+Empty State: Friendly message when no results found
+
+Layout: Sidebar (fixed 256px) + Main content area
+
+Product Detail (/products/:id)
+Purpose: Detailed view of individual product
+
+Sections:
+
+Breadcrumb Navigation: Home / Category / Product Name
+
+Image Gallery:
+
+Main image (square aspect ratio)
+
+Thumbnail gallery (4 images - currently duplicates)
+
+Product Information:
+
+Brand (small uppercase text)
+
+Product name (3xl heading)
+
+Price display (with original price if on sale)
+
+Star ratings (hardcoded 5 stars)
+
+Description text
+
+Quantity selector (+ / -)
+
+"Add to Cart" button (primary color)
+
+Tabs:
+
+Specifications: Brand, Category, SKU
+
+Reviews: Sample review display
+
+Related Products: 4 products from same category
+
+Layout: Two-column grid (image left, info right)
+
+Pen Finder (/pen-finder)
+Purpose: Specialized tool to filter and find pens
+
+Features:
+
+Custom Banner: pen finder.jpg image (no text overlay)
+
+Filters:
+
+Pen Type (Ballpoint, Gel, etc.)
+
+Color (Black, Blue, Red, etc.)
+
+Brand
+
+Product Grid: Filtered results from PRODUCTS array
+
+Only shows Writing category products containing "pen" in name
+
+Layout: Same as ProductList but with specialized filters
+
+Label Finder (/label-finder)
+Purpose: Specialized tool to filter and find labels
+
+Features:
+
+Custom Banner: label finder.jpg image (no text overlay)
+
+Filters:
+
+Label Type (Tape, Stickers, Labels)
+
+Size (12mm, 24mm, etc.)
+
+Brand
+
+Product Grid: Filtered results
+
+Only shows Labeling category products
+
+Layout: Same as ProductList but with specialized filters
+
+Cart (/cart)
+Purpose: Review items before checkout
+
+Features:
+
+Empty State:
+
+Icon + message when cart is empty
+
+"Start Shopping" CTA button
+
+Cart Items List:
+
+Product image, name, brand
+
+Quantity controls (+ / -)
+
+Remove button (trash icon)
+
+Subtotal per item
+
+Order Summary (Sidebar):
+
+Subtotal
+
+Shipping (Free)
+
+Tax (15%)
+
+Total
+
+"Proceed to Checkout" button
+
+Layout: Two-column (cart items + summary sidebar)
+
+Checkout (/checkout)
+Purpose: Collect shipping and contact information
+
+Features:
+
+Progress Indicator: "Step 1 of 4" with progress bar (25%)
+
+Decorative Header: Blue/red gradient blobs
+
+Shipping Address Form:
+
+Full Name
+
+Address
+
+City
+
+State/Province
+
+Postal Code
+
+Phone Number
+
+Contact Information:
+
+Email
+
+Marketing opt-in checkbox
+
+Submit Button: "Continue to Shipping Method"
+
+Form Validation: All fields required
+
+Layout: Single column, max-width 640px
+
+Order Confirmation (/order-confirmation)
+Purpose: Success page after order completion
+
+Features:
+
+Success Icon: Large checkmark
+
+Thank You Message: Confirmation text
+
+Order Details: Order number, estimated delivery
+
+CTA Buttons:
+
+"Continue Shopping"
+
+"Track Order"
+
+Layout: Centered, single column
+
+🧩 Components
+
+Layout Component (Layout.tsx)
+
+Purpose: Persistent header and footer wrapper
+
+Header:
+
+Logo: Pink heart icon + "LoveStationery" text
+
+Navigation Links:
+
+Shop (/products)
+
+Pen Finder (/pen-finder)
+
+Label Finder (/label-finder)
+
+Brands (currently links to /products)
+
+Deals (currently links to /products)
+
+Icons: Search, Shopping cart with item count badge
+
+Sticky: Fixed to top with backdrop blur
+
+Footer:
+
+Branding: Logo + tagline
+
+Links:
+
+Shop section: All Products, Pen Finder, Label Finder, New Arrivals, Featured Brands
+
+Support section: Contact Us, Shipping & Returns, FAQ
+
+Copyright: © 2024 LoveStationery, Inc.
+
+Features:
+
+Active link highlighting (primary color background)
+
+Cart count badge
+
+Responsive navigation (mobile menu not yet implemented)
